@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      # From 3.6.0 Surefire runs TestNG through the JUnit Platform, which cannot read the suite XML files used here
+      - dependency-name: org.apache.maven.plugins:maven-surefire-plugin
+        versions: [">=3.6.0"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

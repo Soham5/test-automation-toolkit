@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Hermetic tests of the library itself: no browser, no network. Sequential because some tests touch shared state -->
+<suite name="Library unit tests">
+  <test name="Library unit tests">
+    <packages>
+      <package name="com.test.automation.ui.selenium.base"/>
+      <package name="com.test.automation.ui.selenium.config"/>
+      <package name="com.test.automation.ui.selenium.driver"/>
+      <package name="com.test.automation.ui.selenium.listeners"/>
+      <package name="com.test.automation.ui.selenium.pages"/>
+      <package name="com.test.automation.ui.selenium.support"/>
+    </packages>
+  </test>
+</suite>
